@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#102a43" />
+  <title>Petition Triage Engine</title>
+  <style>
+    :root { color-scheme: light; --navy:#102a43; --blue:#1769aa; --ink:#243b53; --muted:#627d98; --bg:#f3f7fb; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--ink); }
+    header { padding:24px clamp(18px,4vw,52px) 20px; color:#fff; background:linear-gradient(115deg,#102a43,#1769aa); }
+    .brand { max-width:1440px; margin:auto; }
+    h1 { margin:0 0 8px; font-size:clamp(24px,3vw,36px); letter-spacing:-.03em; }
+    p { margin:0; line-height:1.55; }
+    .sub { color:#d9eaf7; max-width:850px; }
+    .wrap { max-width:1500px; margin:20px auto; padding:0 16px 28px; }
+    .notice { background:#fff8e6; border:1px solid #f1d58a; color:#6b4f00; padding:12px 15px; border-radius:12px; margin-bottom:14px; font-size:14px; line-height:1.5; }
+    .app { overflow:hidden; background:white; border:1px solid #d9e2ec; border-radius:16px; box-shadow:0 10px 30px rgba(16,42,67,.08); }
+    iframe { display:block; width:100%; height:calc(100vh - 210px); min-height:720px; border:0; background:white; }
+    .fallback { padding:13px 16px; text-align:center; color:var(--muted); font-size:14px; }
+    a { color:var(--blue); font-weight:650; }
+    footer { text-align:center; color:var(--muted); font-size:12px; padding:8px 16px 22px; }
+    @media (max-width:700px) { iframe { height:calc(100vh - 230px); min-height:760px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>Petition Triage Engine</h1>
+      <p class="sub">AI-assisted citizen grievance intake · English, Tamil, Hindi and Telugu</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="notice"><strong>Demo notice:</strong> This public demonstration uses synthetic complaint data. Model predictions are experimental and should be reviewed by a human. Do not enter personal or sensitive information. The AI service must be running in its Colab session for this page to work.</div>
+    <section class="app" aria-label="Petition Triage application">
+      <iframe src="https://46c63c7ad78647904e.gradio.live/" title="Petition Triage Engine live application" loading="eager" allow="clipboard-read; clipboard-write" referrerpolicy="no-referrer"></iframe>
+      <div class="fallback">If the embedded app does not load, <a href="https://46c63c7ad78647904e.gradio.live/" target="_blank" rel="noopener noreferrer">open the AI demo directly</a>.</div>
+    </section>
+  </main>
+  <footer>Petition Triage Engine · Hackathon demonstration</footer>
+</body>
+</html>
